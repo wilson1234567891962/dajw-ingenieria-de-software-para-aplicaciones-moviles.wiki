@@ -5,22 +5,19 @@
 ------------
 
 ------------
-#### Proyecto 
-* [Documento general del proyecto](Documento-proyecto)
-* [Problema del proyecto](Problema-proyecto)
-* [Objetivo del proyecto](objetivo-proyecto)
-* [Riesgos identificados​](riesgos-identificados​)
-* [Objetivos de los Stakeholders​](Objetivos-Stakeholders​)
-* [Restricciones de Negocio​](Restricciones-Negocio​)
-* [Restricciones de Tecnología​](Restricciones-Tecnología​)
+#### Inception
+
+
 ------------
 
-#### Diagramas
-* [Diseño UML de la solución](Diseño-UML-de-la-solución)
-* [Modelo de Despliegue](Diseño-Despliegue)
-* [Modelo de Componentes](Diseño-Componentes)
-* [Modelo de Contexto](Diseño-Contexto)
+#### Sprint 1
+
+
 ------------
 
-#### Glosario
-* [Glosario](Glosario)
+#### Sprint 2
+
+
+------------
+
+#### Sprint 3

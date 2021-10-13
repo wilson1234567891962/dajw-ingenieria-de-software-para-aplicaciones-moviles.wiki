@@ -1,6 +1,7 @@
 ------------
-#### Historias de usuario
-* [Historia de usuarios](Listado-de-historias-de-usuario)
+#### Producto general
+* [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario)
+* [Punto de historia](Puntos-de-historia)
 
 ------------
 

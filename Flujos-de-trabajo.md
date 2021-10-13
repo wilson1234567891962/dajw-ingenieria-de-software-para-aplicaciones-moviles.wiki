@@ -4,7 +4,7 @@
 
 |Nombre   |Ubicación (url/directorio)   |Propósito   |
 |---|---|---|
-| MISW4201-202114-Grupo03  |https://github.com/wilson1234567891962/dajw-ingenieria-de-software-para-aplicaciones-moviles  |Repositorio para el proyecto del grupo |
+| MISW4203 - Grupo_DAJW  |https://github.com/wilson1234567891962/dajw-ingenieria-de-software-para-aplicaciones-moviles  |Repositorio para el proyecto del grupo |
 
   
 ### Ramas

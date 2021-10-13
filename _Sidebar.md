@@ -25,5 +25,5 @@
 
 
 #### Acuerdos
-* [Flujo de trabajo y acuerdos](Flujos-de-trabajo)
+* [Flujo de trabajo](Flujos-de-trabajo)
 

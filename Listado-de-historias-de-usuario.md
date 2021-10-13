@@ -2,5 +2,5 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU001](HU001) | Listar actividades  | Como usuario quiero ver un listado de las actividades para revisar todas aquellas que están registradas y llevar las cuentas de estas. | 	@wilson.gonzalez   | 
-| [HU002](HU002) | Abrir actividad  | Como usuario quiero abrir un actividad para ver su información y conocer sus gastos y demás detalles relevantes. | 	@wilson.gonzalez    | 
+| [HU001](HU001) | Consultar catalogo de albumes | Como usuario visitante quiero navegar el catalogo de los albumes para escoger los que mas me interesan | 	@wilson.gonzalez   | 
+| [HU002](HU002) | Consultar la informacion detallada de un album   | Como usuario visitante quiero ver el detalle de un album para ampliar la información sobre el  | 	@wilson.gonzalez    | 

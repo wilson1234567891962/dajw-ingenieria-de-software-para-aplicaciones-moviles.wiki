@@ -1,6 +1,6 @@
 ------------
 #### Historias de usuario
-* [Listado de historias de usuario de disponibilidad](Listado-de-historias-de-usuario)
+* [Historia de usuarios](Listado-de-historias-de-usuario)
 
 ------------
 

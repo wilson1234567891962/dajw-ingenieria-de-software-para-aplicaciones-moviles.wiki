@@ -3,12 +3,12 @@
 
 #### Inception
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario)
-* [Punto de historia](Puntos-de-historia)
+* [Estimación de historias de usuario](Puntos-de-historia)
 
 ------------
 
 #### Sprint 1
-
+[Backlog Sprint 1](Backlog-Sprint-1)
 
 ------------
 
@@ -22,5 +22,6 @@
 
 
 #### Acuerdos
+* [Reglas](Reglas)
 * [Flujo de trabajo](Flujos-de-trabajo)
 

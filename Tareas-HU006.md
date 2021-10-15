@@ -1,4 +1,4 @@
-## Tareas HU001
+## Tareas HU006
 
 1. Revisar el código de backend y hacer las modificaciones necesarias en caso de ser requeridas.
 2. Hacer las pruebas en Postman para ver como se está consumiendo el backend

@@ -3,7 +3,7 @@
 
 #### Inception
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario)
-* [Estimación de historias de usuario](Estimación)
+* [Estimación de historias de usuario](Estimacion)
 
 ------------
 

@@ -22,6 +22,6 @@
 
 #### Reunión semanal 
 
-Horario: lunes de 6:30 pm a 7:30 pm
-Plataforma: Google Meets
-Enlace: https://meet.google.com/tqi-rdbf-ddd
+* Horario: lunes de 6:30 pm a 7:30 pm
+* Plataforma: Google Meets
+* Enlace: https://meet.google.com/tqi-rdbf-ddd

@@ -9,7 +9,7 @@
 
 |Acuerdo|Quienes|Medio|
 |---|---|---|
-|Reunirnos todos los Lunes de 6:30 pm a 7:30 pm para planear las actividades que se llevarán a cabooo durante la semana, solucionar dudas y analizar inconvenientes que puedan interferir con la realización de las actividades.  | Todos  |Google Meets |
+|Reunirnos todos los Lunes de 6:30 pm a 7:30 pm para planear las actividades que se llevarán a cabo durante la semana, solucionar dudas y analizar inconvenientes que puedan interferir con la realización de las actividades.  | Todos  |Google Meets |
 |Todas las comunicaciones del equipo se llevarán a cabo por medio de WhatsApp entre 8:00 am y 9:00 pm | Todos  |WhatsApp |
 |Avisar con mínimo una hora de anticipación en caso de que se presente algún inconveniente para asistir a una reunión| Todos  |WhatsApp |
 |Agendar y enviar enlace a reunión| Jorge Ivan Barrera  |WhatsApp |
@@ -19,3 +19,9 @@
 |Establecer un orden en la reunión de acuerdo a la agenda de las tareas a llevar a cabo | Angélica Rodríguez|Google Meets |
 |Grabar las sesiones en caso de que sea necesario | Dario Herrera|Google Meets |	
 |Estar pendientes de las actividades transversales del proyecto que requieran intervención de todo el equipo | Todos  |Google Meets |
+
+#### Reunión semanal 
+
+Horario: lunes de 6:30 pm a 7:30 pm
+Plataforma: Google Meets
+Enlace: https://meet.google.com/tqi-rdbf-ddd

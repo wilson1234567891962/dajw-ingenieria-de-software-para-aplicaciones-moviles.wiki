@@ -1,5 +1,5 @@
 | Identificador          | Nombre       | Descripción     | Responsable | Tareas | Sprint |
 |------------------------|--------------|-----------------|-------------| -------|--------|
-| [HU006](HU006) | Consultar la información detallada de un coleccionista   | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | 	   | [Tareas](tareas-HU006)| Sprint 3|
-| [HU007](HU007) | Crear un álbum  | Como coleccionista quiero agregar un álbum al listado |    | [Tareas](tareas-HU007)| Sprint 3|
-| [HU008](HU008) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo| 	    | [Tareas](tareas-HU008)| Sprint 3|
+| [HU006](HU006) | Consultar la información detallada de un coleccionista   | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | 	 @dherrera54 y @angelicamariarodriguez  | [Tareas](tareas-HU006)| Sprint 3|
+| [HU007](HU007) | Crear un álbum  | Como coleccionista quiero agregar un álbum al listado |  @wilson.gonzalez y @jorge.barrera  | [Tareas](tareas-HU007)| Sprint 3|
+| [HU008](HU008) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo| 	@wilson.gonzalez y @jorge.barrera    | [Tareas](tareas-HU008)| Sprint 3|

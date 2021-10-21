@@ -5,7 +5,7 @@
 * [Backlog de producto y listado de tareas](Listado-de-historias-de-usuario)
 * [Estimación de historias de usuario](Estimación)
 * [Mockup Navegable](Mockup)
-* [Video reunion](https://user-images.githubusercontent.com/78746286/137556566-2e23d3d8-c8e3-4573-9bb8-38da3ced2d2b.mp4)
+* [Video reunion - W1](https://user-images.githubusercontent.com/78746286/137556566-2e23d3d8-c8e3-4573-9bb8-38da3ced2d2b.mp4)
 ------------
 
 #### Sprint 1

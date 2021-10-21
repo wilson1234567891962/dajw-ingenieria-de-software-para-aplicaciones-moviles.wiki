@@ -1,6 +1,6 @@
 ## Ingeniería de Software para Aplicaciones Móviles
 
-Bienvenidos a la Wiki del proyecto de nuestro grupo de trabajo
+Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 
 ### Integrantes
 
@@ -13,7 +13,7 @@ Bienvenidos a la Wiki del proyecto de nuestro grupo de trabajo
 
 ----
 
-### Acuerdos
+### Reglas del equipo de trabajo
 
 |Acuerdo|Quienes|Medio|
 |---|---|---|

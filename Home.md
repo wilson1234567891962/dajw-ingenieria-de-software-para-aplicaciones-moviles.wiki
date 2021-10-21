@@ -11,6 +11,10 @@ Bienvenidos a la Wiki del proyecto de nuestro grupo de trabajo
 |Jorge Ivan Barrera Rea | ji.barrerar1@uniandes.edu.co |
 |Wilson Alejandro González Gaitán | w.gonzalezg@uniandes.edu.co  |	
 
+----
+
+### Acuerdos
+
 |Acuerdo|Quienes|Medio|
 |---|---|---|
 |Reunirnos todos los Lunes de 6:30 pm a 7:30 pm para planear las actividades que se llevarán a cabo durante la semana, solucionar dudas y analizar inconvenientes que puedan interferir con la realización de las actividades.  | Todos  |Google Meets |
@@ -23,6 +27,8 @@ Bienvenidos a la Wiki del proyecto de nuestro grupo de trabajo
 |Establecer un orden en la reunión de acuerdo a la agenda de las tareas a llevar a cabo | Angélica Rodríguez|Google Meets |
 |Grabar las sesiones en caso de que sea necesario | Dario Herrera|Google Meets |	
 |Estar pendientes de las actividades transversales del proyecto que requieran intervención de todo el equipo | Todos  |Google Meets |
+
+------
 
 #### Reunión semanal 
 

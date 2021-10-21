@@ -4,12 +4,12 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 
 ### Integrantes
 
-|Nombre  |Correo   |
-|---|---|
-|Angélica María Rodríguez Torres  | am.rodriguez12@uniandes.edu.co  |
-|Dario Fernando Herrera González	 | d.herrerag@uniandes.edu.co |
-|Jorge Ivan Barrera Rea | ji.barrerar1@uniandes.edu.co |
-|Wilson Alejandro González Gaitán | w.gonzalezg@uniandes.edu.co  |	
+|Nombre  |Correo   | Github user
+|---|---|---|
+|Angélica María Rodríguez Torres  | am.rodriguez12@uniandes.edu.co  | angelicamariarodriguez |
+|Dario Fernando Herrera González	 | d.herrerag@uniandes.edu.co | Dherrera54 |
+|Jorge Ivan Barrera Rea | ji.barrerar1@uniandes.edu.co | ivanbrij |
+|Wilson Alejandro González Gaitán | w.gonzalezg@uniandes.edu.co  | wilson1234567891962 |	
 
 ----
 

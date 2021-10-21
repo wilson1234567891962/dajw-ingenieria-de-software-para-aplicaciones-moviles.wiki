@@ -1,4 +1,6 @@
-## Bienvenidos a la Wiki del proyecto para Ingeniería de Software para Aplicaciones Móviles
+## Ingeniería de Software para Aplicaciones Móviles
+
+Bienvenidos a la Wiki del proyecto de nuestro grupo de trabajo
 
 ### Integrantes
 

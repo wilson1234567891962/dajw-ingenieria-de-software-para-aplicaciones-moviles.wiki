@@ -30,7 +30,7 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 
 ------
 
-#### Reunión semanal 
+### Reunión semanal 
 
 * Horario: lunes de 6:30 pm a 7:30 pm
 * Plataforma: Google Meets

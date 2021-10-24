@@ -1,6 +1,6 @@
 ### Mockup
 
-https://xd.adobe.com/embed/367dc3d6-0775-4fc5-92b2-c8f5194a6544-632e/
+https://xd.adobe.com/view/90468596-fd9f-48eb-a710-3f66f57fbda6-c515/
 
 ### Paleta de Colores
 

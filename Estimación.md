@@ -1,4 +1,6 @@
-#### Listado de historias de usuario
+#### Estimación de historias de usuario:
+
+La estimación de los puntos de historias de usuario se llevó a cabo a través del proceso Planning Poker (https://play.planningpoker.com), en la cual se mostraba cada una de las historias de usuario y cada participante seleccionada una tarjeta con el puntaje que consideraba esta debía tener. Luego de que todos los participantes habían seleccionado la tarjeta, se descrubrían todas a la vez y se verificaba si había un consenso. En caso que no hubiese consenso, los participantes que habían escogido el mayor y el menor valor exponían sus argumento y se volvía a llevar a cabo el proceso hasta llegar a un consenso. Las tarjetas con los puntos de historia de usuario a seleccionar estaban definidos por la serie de Fibonacci: 1, 2, 3, 5, 8, 13, 21, ...
 
 | Identificador          | Nombre       | Puntaje (PHU)|
 |------------------------|--------------|-----------------|

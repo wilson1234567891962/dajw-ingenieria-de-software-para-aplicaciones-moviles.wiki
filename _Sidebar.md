@@ -11,8 +11,8 @@
 ------------
 
 #### Sprint 1
-[Backlog Sprint 1](Backlog-Sprint-1)
-
+* [Backlog Sprint 1](Backlog-Sprint-1)
+* [Video reunión - W3](https://youtu.be/uhPF4MVeQkw)
 ------------
 
 #### Sprint 2

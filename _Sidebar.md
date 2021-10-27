@@ -7,7 +7,7 @@
 * [Mockup Navegable](Mockup)
 * [Video reunion - W1](https://user-images.githubusercontent.com/78746286/137556566-2e23d3d8-c8e3-4573-9bb8-38da3ced2d2b.mp4)
 * [Video reunion - W2](https://user-images.githubusercontent.com/78746286/138369521-6af19161-2a17-46fa-929a-60da90472285.mp4)
-* [Retrospecitva](https://miro.com/app/board/o9J_lnwXmxo=/)
+* [Retrospectiva](https://miro.com/app/board/o9J_lnwXmxo=/)
 ------------
 
 #### Sprint 1

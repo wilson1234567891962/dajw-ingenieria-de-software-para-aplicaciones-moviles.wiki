@@ -13,6 +13,7 @@
 #### Sprint 1
 * [Backlog Sprint 1](Backlog-Sprint-1)
 * [Video reunión - W3](https://youtu.be/uhPF4MVeQkw)
+* [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ji_barrerar1_uniandes_edu_co/ETlsrBgkJEBAjckjm9hSZa0BzCUio2xdGIa-ArIa3JFUsg?e=v9q2TC)
 ------------
 
 #### Sprint 2

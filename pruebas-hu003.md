@@ -4,3 +4,4 @@ https://uniandes-my.sharepoint.com/:x:/g/personal/am_rodriguez12_uniandes_edu_co
 
 Documento adjunto
 
+[Inventario de pruebas para Inventario.xlsx](https://github.com/wilson1234567891962/dajw-ingenieria-de-software-para-aplicaciones-moviles/files/7491372/Inventario.de.pruebas.para.HU003.xlsx)

@@ -17,6 +17,8 @@
 * [Diagrama de arquitectura Sprint 1](Diagrama-componentes-sprint-1)
 * [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ji_barrerar1_uniandes_edu_co/ETlsrBgkJEBAjckjm9hSZa0BzCUio2xdGIa-ArIa3JFUsg?e=v9q2TC)
 * [Inventario de pruebas de las historias](Inventario-pruebas)
+* [Retrospectiva](https://miro.com/app/board/o9J_ljFUe1Q=/)
+* [Burndown chart](https://uniandes-my.sharepoint.com/:x:/g/personal/ji_barrerar1_uniandes_edu_co/ESRKgS-vnIpHhWHz8fljfKwB_19Z1gdLzQQBJ1c6S5c-XQ?e=ShQ9Zc)
 ------------
 
 #### Sprint 2

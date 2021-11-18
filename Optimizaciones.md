@@ -59,6 +59,12 @@ Despues de la mejora
 
 Error del  mensaje 
 
+![Captura](https://user-images.githubusercontent.com/33532595/142335917-9e49dff4-258b-483a-855d-23ed89c625ed.JPG)
+
+Despues
+
+
+
 
 
 

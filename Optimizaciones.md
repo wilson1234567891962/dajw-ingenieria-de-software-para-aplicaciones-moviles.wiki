@@ -55,5 +55,11 @@ Despues de la mejora
 ![Captura](https://user-images.githubusercontent.com/33532595/142335577-43093b24-9897-4603-b6c1-2baca9f81463.JPG)
 ### 
 
+* attached del RecyclerView de manera correcta antes del thread
+
+Error del  mensaje 
+
+
+
 
 

@@ -63,6 +63,9 @@ Error del  mensaje
 
 Despues
 
+![Captura](https://user-images.githubusercontent.com/33532595/142336251-d82ca326-8413-45d3-a470-83b244da168d.JPG)
+
+
 
 
 

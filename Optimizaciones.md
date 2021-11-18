@@ -29,5 +29,7 @@ Codigo de **AndroidViewModel**
 
 ![Captura](https://user-images.githubusercontent.com/33532595/142332731-0b9f44b0-a575-4d76-8059-3ac3ae1b96cc.JPG)
 
+* Ejecucion del comando **gradlew lint**
+
 
 

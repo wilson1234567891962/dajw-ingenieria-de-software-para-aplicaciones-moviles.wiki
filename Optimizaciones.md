@@ -7,4 +7,5 @@
 
 * Ahora se implementalas interfaces y metodos correespondientes 
 
-  
+
+![Captura](https://user-images.githubusercontent.com/33532595/142323851-8cda0812-49b0-4ad7-8589-19d542d679ab.JPG)

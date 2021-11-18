@@ -1,2 +1,2 @@
-“Application Not Responding Errors” (ANRs)
+**Application Not Responding Errors**
 

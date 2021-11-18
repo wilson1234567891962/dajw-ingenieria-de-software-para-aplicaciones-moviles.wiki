@@ -44,7 +44,15 @@ Currently detected usages in: root project 'My Application', project ':app', pro
 
 ![Captura](https://user-images.githubusercontent.com/33532595/142333351-35709482-e3b2-4da7-99aa-c92d2218252d.JPG)
 
-* Eliminar variables que no se estaban usando 
+* Eliminar variables que no se estaban usando
+ 
+Antes de la mejora
+
+![Captura](https://user-images.githubusercontent.com/33532595/142334872-444563d8-eb0a-46ac-8ae2-f41d6ea77bf8.JPG)
+
+Despues de la mejora 
+
+
 
 
 

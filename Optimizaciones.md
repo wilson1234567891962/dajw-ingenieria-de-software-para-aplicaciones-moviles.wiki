@@ -31,5 +31,17 @@ Codigo de **AndroidViewModel**
 
 * Ejecucion del comando **gradlew lint**
 
+![Captura](https://user-images.githubusercontent.com/33532595/142333186-58ceece5-26d6-4188-bfb3-1e1c1bbff212.JPG)
+
+Correciones de lint
+
+Ejemplo 
+
+WARNING:: Please remove usages of `jcenter()` Maven repository from your build scripts and migrate your build to other Maven repositories.
+This repository is deprecated and it will be shut down in the future.
+See http://developer.android.com/r/tools/jcenter-end-of-service for more information.
+Currently detected usages in: root project 'My Application', project ':app', project ':core', ...
+
+
 
 

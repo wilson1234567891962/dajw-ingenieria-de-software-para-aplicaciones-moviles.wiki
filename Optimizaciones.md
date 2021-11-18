@@ -11,3 +11,9 @@
 ![Captura](https://user-images.githubusercontent.com/33532595/142323851-8cda0812-49b0-4ad7-8589-19d542d679ab.JPG)
 
 ![Captura](https://user-images.githubusercontent.com/33532595/142325337-3fa55716-970b-4c32-85ba-12d2bf929477.JPG)
+
+
+**Consumo de memoria de la app**
+
+* Eliminacion de codigo que no se estaba utilizando 
+

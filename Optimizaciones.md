@@ -18,3 +18,10 @@
 * Eliminacion de codigo que no se estaba utilizando 
 
 ![Captura](https://user-images.githubusercontent.com/33532595/142331437-b85a0e53-dac9-4723-8638-ed5ac9b73784.JPG)
+
+* Implementacion de livedata para los objetos para el tema de la cache 
+
+ 
+
+
+

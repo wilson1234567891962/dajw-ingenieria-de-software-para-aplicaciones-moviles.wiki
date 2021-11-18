@@ -42,6 +42,7 @@ This repository is deprecated and it will be shut down in the future.
 See http://developer.android.com/r/tools/jcenter-end-of-service for more information.
 Currently detected usages in: root project 'My Application', project ':app', project ':core', ...
 
+![Captura](https://user-images.githubusercontent.com/33532595/142333351-35709482-e3b2-4da7-99aa-c92d2218252d.JPG)
 
 
 

@@ -21,7 +21,11 @@
 
 * Implementacion de livedata para los objetos para el tema de la cache 
 
- 
+Codigo de **AndroidViewModel**
+
+![Captura](https://user-images.githubusercontent.com/33532595/142332172-5417e9dc-a709-4bdc-bf8c-d82ec96a3c77.JPG)
+
+ Unicamente se llama una vez el servicio 
 
 
 

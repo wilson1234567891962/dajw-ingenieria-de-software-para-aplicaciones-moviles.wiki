@@ -25,7 +25,7 @@
 * [Backlog Sprint 2](Backlog-Sprint-2)
 * [Video reunión - W5](https://youtu.be/1EzsrGTxfJU)
 * [micro-optimizaciones](Optimizaciones)
-* [Retrospectiva](https://miro.com/app/board/o9J_ljFUe1Q=/)
+* [Retrospectiva](https://miro.com/app/board/o9J_ljFUe1Q=/?invite_link_id=482109838558)
 ------------
 
 #### Sprint 3

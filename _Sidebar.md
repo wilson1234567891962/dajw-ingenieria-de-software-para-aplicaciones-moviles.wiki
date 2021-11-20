@@ -26,7 +26,7 @@
 * [Video reunión - W5](https://youtu.be/1EzsrGTxfJU)
 * [micro-optimizaciones](Optimizaciones)
 * [Retrospectiva](https://miro.com/app/board/o9J_ljFUe1Q=/?invite_link_id=482109838558)
-* [Inventario de pruebas de las historias - Spring 2](Inventario-pruebas-sprint-2)
+* [Inventario de pruebas de las historias - Sprint 2](Inventario-pruebas-sprint-2)
 * [Diagrama de arquitectura Sprint 2](Diagrama-componentes-sprint-2)
 ------------
 

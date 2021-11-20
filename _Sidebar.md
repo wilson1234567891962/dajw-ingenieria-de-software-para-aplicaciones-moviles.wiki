@@ -24,10 +24,12 @@
 #### Sprint 2
 * [Backlog Sprint 2](Backlog-Sprint-2)
 * [Video reunión - W5](https://youtu.be/1EzsrGTxfJU)
-* [Micro-optimizaciones](Optimizaciones)
-* [Retrospectiva](https://miro.com/app/board/o9J_ljFUe1Q=/?invite_link_id=482109838558)
-* [Inventario de pruebas de las historias - Sprint 2](Inventario-pruebas-sprint-2)
 * [Diagrama de arquitectura Sprint 2](Diagrama-componentes-sprint-2)
+* [Estrategia de Pruebas]()
+* [Inventario de pruebas de las historias](Inventario-pruebas-sprint-2)
+* [Micro-optimizaciones](Optimizaciones)
+* [Perfilamiento]()
+
 ------------
 
 #### Sprint 3

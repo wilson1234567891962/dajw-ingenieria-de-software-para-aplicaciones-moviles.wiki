@@ -1,3 +1,3 @@
-A continuación, puede encontrar el inventario de pruebas que se llevaron a cabo para la validación de la historia HU002 HU004 y HU005 
+A continuación, puede encontrar el inventario de pruebas que se llevaron a cabo durante el Sprint 2
 
-https://uniandes-my.sharepoint.com/:x:/g/personal/am_rodriguez12_uniandes_edu_co/Eficy5wfxK1ElrMCOkx4a7YB49sbFmzEMiJivWIi8In9wA?e=evAcDa
+https://uniandes-my.sharepoint.com/:x:/r/personal/am_rodriguez12_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B11906858-597D-4A0E-8770-79626C4A65E3%7D&file=Inventario%20de%20pruebas.xlsx&action=edit&mobileredirect=true&wdNewAndOpenCt=1637463844641&ct=1637463844641&wdPreviousSession=ca5c7b93-7ff7-4532-94c8-511eae58ae77&wdOrigin=OFFICECOM-WEB.MAIN.UPLOAD

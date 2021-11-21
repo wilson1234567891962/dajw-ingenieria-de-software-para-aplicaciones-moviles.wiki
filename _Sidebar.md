@@ -29,6 +29,7 @@
 * [Inventario de pruebas de las historias](Inventario-pruebas-sprint-2)
 * [Micro-optimizaciones](Optimizaciones)
 * [Perfilamiento](https://uniandes-my.sharepoint.com/:w:/r/personal/am_rodriguez12_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B78DA31A2-AE39-45AF-B923-E70C7CE3BA7F%7D&file=Perfilamiento%20de%20la%20Aplicaci%C3%B3n.docx&wdOrigin=OFFICECOM-WEB.MAIN.REC&ct=1637466337282&action=default&mobileredirect=true)
+* [Resultados de la ejecución de pruebas](https://uniandes-my.sharepoint.com/:w:/r/personal/am_rodriguez12_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B78DA31A2-AE39-45AF-B923-E70C7CE3BA7F%7D&file=Perfilamiento%20de%20la%20Aplicaci%C3%B3n.docx&wdOrigin=OFFICECOM-WEB.MAIN.REC&ct=1637466337282&action=default&mobileredirect=true&cid=3952fa29-3d5f-49e7-8eb7-bb72f4ab75b5)
 
 ------------
 

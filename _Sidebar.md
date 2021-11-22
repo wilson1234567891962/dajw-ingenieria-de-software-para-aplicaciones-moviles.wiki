@@ -24,6 +24,7 @@
 #### Sprint 2
 * [Backlog Sprint 2](Backlog-Sprint-2)
 * [Video reunión - W5](https://youtu.be/1EzsrGTxfJU)
+* [Video reunión - W6](https://youtu.be/O1UnyIsVXJs)
 * [Diagrama de arquitectura Sprint 2](Diagrama-componentes-sprint-2)
 * [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/EZMAmGsK0uNHm6QJlxMedfgBXUR1NCyZ1sazGz9DA9vh8w?e=vLGnT2)
 * [Inventario de pruebas de las historias](Inventario-pruebas-sprint-2)

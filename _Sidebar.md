@@ -31,6 +31,7 @@
 * [Micro-optimizaciones](Optimizaciones)
 * [Perfilamiento](https://uniandes-my.sharepoint.com/:w:/r/personal/am_rodriguez12_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B78DA31A2-AE39-45AF-B923-E70C7CE3BA7F%7D&file=Perfilamiento%20de%20la%20Aplicaci%C3%B3n.docx&wdOrigin=OFFICECOM-WEB.MAIN.REC&ct=1637466337282&action=default&mobileredirect=true)
 * [Resultados de la ejecución de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/EYWJjngO2WNAlOrA79mEWd4BFQ9MKq2o9SC13-rIhB9peg?e=JDnlN3)
+* [Retrospectiva](https://miro.com/app/board/o9J_ljFUe1Q=/)
 
 ------------
 

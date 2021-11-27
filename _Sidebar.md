@@ -36,7 +36,8 @@
 ------------
 
 #### Sprint 3
-[Backlog Sprint 3](Backlog-Sprint-3)
+* [Backlog Sprint 3](Backlog-Sprint-3)
+* [Video reunión - W7](https://youtu.be/yTzIERQiEE0)
 
 ------------
 

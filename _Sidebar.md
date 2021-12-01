@@ -41,6 +41,7 @@
 * [Diagrama de arquitectura Sprint 3](Diagrama-componentes-sprint-3)
 * [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/ERDzxaiMHshCgP03AK2gr1wBgEJFN5lRQhUXSRIouq4NhA?e=mhTQsT)
 * [Inventario de pruebas de las historias](https://uniandes-my.sharepoint.com/:x:/g/personal/am_rodriguez12_uniandes_edu_co/EY-2a_XM1ohHkxSlJN1dd8wBFcs6r9wkx_myLJdtqiqweg?e=YZM86z)
+* [Micro-optimizaciones](Optimizaciones)
 
 ------------
 

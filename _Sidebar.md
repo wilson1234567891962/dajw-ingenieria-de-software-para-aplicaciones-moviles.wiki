@@ -38,6 +38,7 @@
 #### Sprint 3
 * [Backlog Sprint 3](Backlog-Sprint-3)
 * [Video reunión - W7](https://youtu.be/yTzIERQiEE0)
+* [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/ERDzxaiMHshCgP03AK2gr1wBgEJFN5lRQhUXSRIouq4NhA?e=mhTQsT)
 
 ------------
 

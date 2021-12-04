@@ -42,6 +42,7 @@
 * [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/ERDzxaiMHshCgP03AK2gr1wBgEJFN5lRQhUXSRIouq4NhA?e=mhTQsT)
 * [Inventario de pruebas de las historias](https://uniandes-my.sharepoint.com/:x:/g/personal/am_rodriguez12_uniandes_edu_co/EY-2a_XM1ohHkxSlJN1dd8wBFcs6r9wkx_myLJdtqiqweg?e=YZM86z)
 * [Micro-optimizaciones](Optimizaciones)
+* [Burndown chart](https://uniandes-my.sharepoint.com/:x:/g/personal/ji_barrerar1_uniandes_edu_co/ETU1WQIwpWVEj1I3SUJPurgBAYa5NxNGNVJ1CkqW3a-kWg?e=t4A9cZ)
 
 ------------
 

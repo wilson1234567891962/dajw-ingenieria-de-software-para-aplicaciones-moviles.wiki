@@ -40,7 +40,7 @@
 * [Video reunión - W7](https://youtu.be/yTzIERQiEE0)
 * [Video reunión - W8](https://youtu.be/uov0g4P2J94)
 * [Diagrama de arquitectura Sprint 3](Diagrama-componentes-sprint-3)
-* [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/ERDzxaiMHshCgP03AK2gr1wBgEJFN5lRQhUXSRIouq4NhA?e=mhTQsT)
+* [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/am_rodriguez12_uniandes_edu_co/Ed3XaHs7vIJOqTYVf3xeiTIBYGjuSZGR14Z8LnsegQrhvw?e=3wQKrU)
 * [Inventario de pruebas de las historias](https://uniandes-my.sharepoint.com/:x:/g/personal/am_rodriguez12_uniandes_edu_co/EY-2a_XM1ohHkxSlJN1dd8wBFcs6r9wkx_myLJdtqiqweg?e=YZM86z)
 * [Micro-optimizaciones](Optimizaciones)
 * [Burndown chart](Burndown-Chart)
